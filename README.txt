@@ -1,0 +1,1 @@
+Upload index.html, pingala.jpg and volume-1.pdf to the root of the GitHub repository. Enable Pages from main / (root). Replace volume-1.pdf for future editions, and update the edition label and chapter page links in index.html. The PDF is a private review draft; a public repository makes it publicly accessible. Publish only when ready.
